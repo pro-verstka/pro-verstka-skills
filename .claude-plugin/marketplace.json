@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "pro-verstka",
+  "description": "Скиллы для вёрстки макетов по методологии pro-verstka",
+  "owner": {
+    "name": "pro-verstka"
+  },
+  "plugins": [
+    {
+      "name": "pro-verstka",
+      "description": "Вёрстка макетов по методологии pro-verstka: методология, настройка проекта опросом, аудит соответствия правилам.",
+      "author": {
+        "name": "pro-verstka"
+      },
+      "category": "development",
+      "source": "./plugins/pro-verstka"
+    }
+  ]
+}

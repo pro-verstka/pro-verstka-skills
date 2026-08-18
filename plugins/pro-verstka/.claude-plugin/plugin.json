@@ -1,0 +1,22 @@
+{
+  "name": "pro-verstka",
+  "version": "1.0.0",
+  "description": "Методология вёрстки макетов: слои page → widget → component, BEM с одинарным подчёркиванием, поведение на data-атрибутах, дизайн-токены в CSS-переменных, флюидный адаптив на rem+vw. Настройка проекта опросом, каталог паттернов компонентов и аудит соответствия правилам.",
+  "author": {
+    "name": "pro-verstka"
+  },
+  "keywords": [
+    "верстка",
+    "markup",
+    "bem",
+    "scss",
+    "responsive",
+    "figma",
+    "frontend"
+  ],
+  "skills": [
+    "./skills/verstka",
+    "./skills/init",
+    "./skills/audit"
+  ]
+}
